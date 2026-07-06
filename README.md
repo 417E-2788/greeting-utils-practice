@@ -11,7 +11,7 @@ print(greet("World"))
 # -> "Hello, World!"
 ```
 
-## Installtion
+## Installation
 
 ```bash
 pip install -r requirements.txt
